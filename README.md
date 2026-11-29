@@ -143,7 +143,7 @@ The case is particularly notable because approximately **67,000 older customer r
 
 The complete analysis, including screenshots, source evidence, incident timeline, impact analysis, threat-actor discussion, company response, conclusion, and references is available in the PDF:
 
-**[📄 Read the Full Case Study](./Trezor-ShipMonk-Supply-Chain-Case-Study.pdf)**
+**[📄 Read the Full Case Study](./Trezor-ShipMonk-Supply-Chain-Case-Study.pdf.pdf)**
 
 ---
 
